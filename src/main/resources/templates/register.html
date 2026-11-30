@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>注册 · 青简书屋</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="auth-body" data-page="register">
+<main class="auth-card">
+    <p class="eyebrow">Create account</p>
+    <h1>注册读者</h1>
+    <p class="lead">用户名 2–16 位，密码至少 6 位。</p>
+    <form id="register-form">
+        <label>用户名<input name="username" autocomplete="username" required></label>
+        <label>显示名<input name="displayName" autocomplete="nickname"></label>
+        <label>密码<input name="password" type="password" autocomplete="new-password" required></label>
+        <button class="primary" type="submit">注册并进入</button>
+    </form>
+    <p class="switch">已有账号？<a href="/login">登录</a></p>
+    <p id="toast" class="form-error" hidden></p>
+</main>
+<script th:src="@{/js/app.js}"></script>
+</body>
+</html>
