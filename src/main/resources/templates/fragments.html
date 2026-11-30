@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${title} + ' · 青简书屋'">青简书屋</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<aside th:fragment="nav" class="sider">
+    <a class="brand" href="/books">青简书屋</a>
+    <p class="brand-sub">在线图书管理系统</p>
+    <nav class="sider-nav">
+        <a href="/books">馆藏</a>
+        <a href="/borrows">我的借阅</a>
+    </nav>
+    <button type="button" id="logout" class="text-btn">退出登录</button>
+</aside>
+</body>
+</html>
